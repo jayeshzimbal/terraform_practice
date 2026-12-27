@@ -1,6 +1,6 @@
-output "vpc_id" {
+output "ec2" {
     value = {
-        vpc = aws_vpc.terraform.vpc_id
-    }
+       public = module.ec2.ec2_ips.public_instance_public_ip
   
+}
 }
