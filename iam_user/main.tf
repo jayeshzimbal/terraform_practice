@@ -34,5 +34,5 @@ resource "aws_iam_access_key" "tf" {
 
 resource "aws_iam_user_policy_attachment" "test-attach" {
   user       = aws_iam_user.tf.name
-  policy_arn = "arn:aws:iam::aws:policy/AdministratorAccess"
+  policy_arn = var.policy
 }
